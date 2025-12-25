@@ -119,3 +119,4 @@ The `ft_new_str` function appears to aim at creating a new string by removing ev
 6. **Freeing Original String**:
    - Before returning `new_str`, the original string `s` is freed (`return (free(s), new_str);`), ensuring proper memory management.
 # gnl
+# gnl
